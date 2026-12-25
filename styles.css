@@ -1,4 +1,4 @@
-/* Jigar Patel — Career Edition
+/* Jigar Patel
    1. Tokens
    2. Base
    3. Header
@@ -340,7 +340,6 @@ a {
   min-width: 0;
 }
 
-.frame-top,
 .hero-foot {
   width: min(1180px, 100%);
   margin-inline: auto;
@@ -353,10 +352,6 @@ a {
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: var(--accent);
-}
-
-.frame-top {
-  justify-content: flex-end;
 }
 
 .hero-stage {
