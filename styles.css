@@ -700,48 +700,6 @@ a {
   border-color: rgba(14, 14, 14, 0.28);
 }
 
-.poster-photo {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  max-width: none;
-  object-fit: cover;
-  opacity: 0.16;
-  z-index: 0;
-  pointer-events: none;
-  -webkit-mask-image: radial-gradient(ellipse 78% 72% at 62% 42%, #000 18%, transparent 76%);
-  mask-image: radial-gradient(ellipse 78% 72% at 62% 42%, #000 18%, transparent 76%);
-}
-
-.chapter--cream .poster-photo {
-  opacity: 0.14;
-}
-
-.poster::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  pointer-events: none;
-  background: linear-gradient(180deg, rgba(20, 20, 20, 0.28), rgba(20, 20, 20, 0.5));
-}
-
-.chapter--cream .poster::after {
-  background: linear-gradient(180deg, rgba(242, 235, 221, 0.42), rgba(242, 235, 221, 0.58));
-}
-
-.photo-credit {
-  margin: 0.2rem 0.7rem 0.8rem;
-  font-size: 0.72rem;
-  line-height: 1.4;
-  color: var(--page-muted);
-}
-
-.photo-credit a {
-  color: inherit;
-}
-
 .poster::before {
   content: "";
   position: absolute;

@@ -40,16 +40,6 @@ Fonts load from the Google Fonts link in `index.html` (Anton for headlines, Inte
 
 There is no portrait yet. Search `index.html` for `PHOTO SLOT` and follow the comment.
 
-Career chapters use faint background photos stored in `assets/career/`. They are decorative, lazy-loaded, and kept low in opacity so the text stays readable.
-
-- Blueprint Alpha: Chicago skyline from the breakwater, by David Wilson, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:19970921_06_Chicago_skyline_from_breakwater._(6067323709).jpg).
-- Lighthouse Investments: a house, by boyhands, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:154810424_-_Flickr_-_boyhands.jpg).
-- AJS Remodeling: kitchen renovation, by Tomwsulcer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kitchen_renovation_project_mostly_finished_tools_still_on_counter.JPG).
-- Spire Technology: lone office worker, by Jadon Barnes, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lone_office_worker_(Unsplash).jpg), originally published on Unsplash.
-- BAPS: Ardmore Avenue Community Center, by Kreuz und quer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ardmore_Avenue_Community_Center,_Ardmore,_Pennsylvania.jpg).
-
-The two CC BY photos are also credited on the page, after the BAPS chapter.
-
 Search for `LinkedIn`. Add a real profile URL when you have one. No link is rendered until then.
 
 ## Motion
